@@ -1,7 +1,9 @@
 # research
 
-주제별 **딥리서치 노트**를 쌓아 두는 폴더입니다.
+[English](README.md) | [한국어](README.ko.md)
 
-- 한 주제당 하나의 마크다운 파일(또는 폴더)로 정리합니다.
-- 조사 배경, 비교표, 근거 링크, 결론과 남은 의문점을 함께 남깁니다.
-- 웹 뷰어의 **Research** 탭에서 이 안내를 볼 수 있습니다.
+A folder for collecting **deep-research notes** by topic.
+
+- Keep one Markdown file (or folder) per topic.
+- Record the background, comparison tables, source links, conclusions, and open questions together.
+- The **Research** tab of the web viewer shows this guide.

@@ -1,7 +1,9 @@
 # experiments
 
-**토이 프로젝트와 작은 실험**을 자유롭게 올려 두는 폴더입니다.
+[English](README.md) | [한국어](README.ko.md)
 
-- 실험 하나당 하위 폴더 하나를 만들고, 실행 방법과 결과를 짧은 `README.md`로 남깁니다.
-- 만들다 만 것, 실패한 시도도 그대로 둡니다.
-- 웹 뷰어의 **Experiments** 탭에서 이 안내를 볼 수 있습니다.
+A folder for freely uploading **toy projects and small experiments**.
+
+- Create one subfolder per experiment and leave a short `README.md` with how to run it and what came out.
+- Unfinished work and failed attempts stay as they are.
+- The **Experiments** tab of the web viewer shows this guide.

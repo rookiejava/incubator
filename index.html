@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>incubator</title>
-<meta name="description" content="작은 실험, 딥리서치, 데일리 브리핑을 자유롭게 쌓아 두는 개인 인큐베이터 공간">
+<meta name="description" content="작은 실험, 딥리서치, 데일리 브리핑을 자유롭게 쌓아 두는 개인 인큐베이터 공간 — a personal incubator for small experiments, deep research, and daily briefings">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
 <script>
   (function () {
@@ -125,8 +125,34 @@
   }
   .tab:hover { color: var(--text); text-decoration: none; }
   .tab.active { background: var(--tab-active-bg); color: var(--text); box-shadow: var(--shadow); }
-  .icon-btn {
+  .lang-switch {
     margin-left: auto;
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-soft);
+    flex: 0 0 auto;
+  }
+  .lang-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    line-height: 1.4;
+    padding: 4px 9px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active { background: var(--tab-active-bg); color: var(--text); box-shadow: var(--shadow); }
+  .icon-btn {
+    margin-left: 8px;
     width: 38px; height: 38px;
     flex: 0 0 auto;
     display: grid; place-items: center;
@@ -343,12 +369,13 @@
     .page-view .card { padding: 18px 16px; border-radius: 12px; }
   }
 
-  @media (max-width: 600px) {
+  @media (max-width: 740px) {
     .topbar-inner { flex-wrap: wrap; height: auto; padding: 8px 14px; gap: 8px 10px; }
     .brand { order: 1; }
     .brand-sub { display: none; }
-    .icon-btn { order: 2; width: 34px; height: 34px; }
-    .tabs { order: 3; width: 100%; justify-content: space-between; }
+    .lang-switch { order: 2; margin-left: auto; }
+    .icon-btn { order: 3; margin-left: 0; width: 34px; height: 34px; }
+    .tabs { order: 4; width: 100%; justify-content: space-between; }
     .tab { flex: 1; text-align: center; padding: 7px 6px; font-size: 13.5px; }
   }
 </style>
@@ -357,18 +384,22 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#briefings" aria-label="incubator 홈">
+    <a class="brand" id="brand-link" href="#briefings" aria-label="incubator 홈" data-i18n-aria="brandHome">
       <span class="brand-mark" aria-hidden="true">🧪</span>
       <span class="brand-text">
         <span class="brand-name">incubator</span>
         <span class="brand-sub">rookiejava</span>
       </span>
     </a>
-    <nav class="tabs" aria-label="영역">
-      <a class="tab" data-tab="briefings" href="#briefings">Briefings</a>
-      <a class="tab" data-tab="research" href="#research">Research</a>
-      <a class="tab" data-tab="experiments" href="#experiments">Experiments</a>
+    <nav class="tabs" aria-label="영역" data-i18n-aria="navLabel">
+      <a class="tab" data-tab="briefings" href="#briefings" data-i18n="tabBriefings">Briefings</a>
+      <a class="tab" data-tab="research" href="#research" data-i18n="tabResearch">Research</a>
+      <a class="tab" data-tab="experiments" href="#experiments" data-i18n="tabExperiments">Experiments</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-aria="langLabel">
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
     <button id="theme-toggle" class="icon-btn" type="button" aria-label="테마 전환" title="라이트/다크 테마 전환">
       <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="12" cy="12" r="5"></circle>
@@ -390,18 +421,18 @@
 
 <main class="container">
   <noscript>
-    <p style="padding:24px 20px;color:var(--text-muted)">이 뷰어는 JavaScript가 필요합니다. 대신 <a href="https://github.com/rookiejava/incubator">GitHub 저장소</a>에서 브리핑을 볼 수 있어요.</p>
+    <p style="padding:24px 20px;color:var(--text-muted)">이 뷰어는 JavaScript가 필요합니다. 대신 <a href="https://github.com/rookiejava/incubator">GitHub 저장소</a>에서 브리핑을 볼 수 있어요.<br>This viewer requires JavaScript. You can read the briefings in the <a href="https://github.com/rookiejava/incubator">GitHub repository</a> instead.</p>
   </noscript>
 
   <!-- Briefings -->
   <section id="view-briefings" class="view briefings-layout" hidden>
-    <aside class="sidebar" aria-label="브리핑 목록">
+    <aside class="sidebar" aria-label="브리핑 목록" data-i18n-aria="sidebarAria">
       <div class="sidebar-head">
-        <span class="sidebar-title">생성형 UI 동향</span>
+        <span class="sidebar-title" id="sidebar-title" data-i18n="sidebarTitle">생성형 UI 동향</span>
         <span class="sidebar-count" id="briefing-count"></span>
       </div>
       <nav id="briefing-list" class="briefing-list"></nav>
-      <a class="sidebar-link" href="https://github.com/rookiejava/incubator" target="_blank" rel="noopener noreferrer">GitHub 저장소 ↗</a>
+      <a class="sidebar-link" href="https://github.com/rookiejava/incubator" target="_blank" rel="noopener noreferrer" data-i18n="repoLink">GitHub 저장소 ↗</a>
     </aside>
     <article class="content">
       <div class="content-meta" id="briefing-meta"></div>
@@ -412,23 +443,23 @@
   <!-- Research -->
   <section id="view-research" class="view page-view" hidden>
     <header class="page-head">
-      <p class="eyebrow">Deep research</p>
-      <h1>Research</h1>
-      <p class="lede">주제별 딥리서치 노트를 모아 두는 공간입니다.</p>
+      <p class="eyebrow" data-i18n="researchEyebrow">딥리서치</p>
+      <h1 data-i18n="researchTitle">Research</h1>
+      <p class="lede" data-i18n="researchLede">주제별 딥리서치 노트를 모아 두는 공간입니다.</p>
     </header>
     <div id="research-reader" class="md card"><p class="muted">불러오는 중…</p></div>
-    <p class="page-foot"><a href="https://github.com/rookiejava/incubator/tree/main/research" target="_blank" rel="noopener noreferrer">GitHub에서 research 폴더 보기 ↗</a></p>
+    <p class="page-foot"><a href="https://github.com/rookiejava/incubator/tree/main/research" target="_blank" rel="noopener noreferrer" data-i18n="researchFoot">GitHub에서 research 폴더 보기 ↗</a></p>
   </section>
 
   <!-- Experiments -->
   <section id="view-experiments" class="view page-view" hidden>
     <header class="page-head">
-      <p class="eyebrow">Toy projects</p>
-      <h1>Experiments</h1>
-      <p class="lede">토이 프로젝트와 작은 실험을 자유롭게 올려 두는 공간입니다.</p>
+      <p class="eyebrow" data-i18n="experimentsEyebrow">토이 프로젝트</p>
+      <h1 data-i18n="experimentsTitle">Experiments</h1>
+      <p class="lede" data-i18n="experimentsLede">토이 프로젝트와 작은 실험을 자유롭게 올려 두는 공간입니다.</p>
     </header>
     <div id="experiments-reader" class="md card"><p class="muted">불러오는 중…</p></div>
-    <p class="page-foot"><a href="https://github.com/rookiejava/incubator/tree/main/experiments" target="_blank" rel="noopener noreferrer">GitHub에서 experiments 폴더 보기 ↗</a></p>
+    <p class="page-foot"><a href="https://github.com/rookiejava/incubator/tree/main/experiments" target="_blank" rel="noopener noreferrer" data-i18n="experimentsFoot">GitHub에서 experiments 폴더 보기 ↗</a></p>
   </section>
 </main>
 
@@ -443,24 +474,115 @@
 (function () {
   'use strict';
 
-  /* ================= theme ================= */
+  /* ================= i18n ================= */
+  var LANG_KEY = 'incubator-lang';
   var THEME_KEY = 'incubator-theme';
   var root = document.documentElement;
 
+  var I18N = {
+    ko: {
+      sidebarTitle: '생성형 UI 동향',
+      sidebarAria: '브리핑 목록',
+      repoLink: 'GitHub 저장소 ↗',
+      brandHome: 'incubator 홈',
+      navLabel: '영역',
+      langLabel: '언어 선택',
+      tabBriefings: 'Briefings',
+      tabResearch: 'Research',
+      tabExperiments: 'Experiments',
+      themeToLight: '라이트 테마로 전환',
+      themeToDark: '다크 테마로 전환',
+      loadingIndex: '브리핑 목록을 불러오는 중…',
+      loadingBriefing: '브리핑을 불러오는 중…',
+      loadingPage: '불러오는 중…',
+      githubSource: 'GitHub 원문 ↗',
+      viewOnGithub: 'GitHub에서 원문 보기 ↗',
+      errorBriefing: '브리핑을 불러오지 못했어요.',
+      errorIndex: '브리핑 인덱스를 불러오지 못했어요.',
+      errorIndexHint: 'briefings/index.json 파일을 확인해 주세요.',
+      errorPage: '내용을 불러오지 못했어요.',
+      emptyBriefings: '아직 등록된 브리핑이 없어요.',
+      briefingFallback: '브리핑',
+      researchEyebrow: '딥리서치',
+      researchTitle: 'Research',
+      researchLede: '주제별 딥리서치 노트를 모아 두는 공간입니다.',
+      researchFoot: 'GitHub에서 research 폴더 보기 ↗',
+      experimentsEyebrow: '토이 프로젝트',
+      experimentsTitle: 'Experiments',
+      experimentsLede: '토이 프로젝트와 작은 실험을 자유롭게 올려 두는 공간입니다.',
+      experimentsFoot: 'GitHub에서 experiments 폴더 보기 ↗'
+    },
+    en: {
+      sidebarTitle: 'Generative UI Briefings',
+      sidebarAria: 'Briefing list',
+      repoLink: 'GitHub repository ↗',
+      brandHome: 'incubator home',
+      navLabel: 'Sections',
+      langLabel: 'Language',
+      tabBriefings: 'Briefings',
+      tabResearch: 'Research',
+      tabExperiments: 'Experiments',
+      themeToLight: 'Switch to light theme',
+      themeToDark: 'Switch to dark theme',
+      loadingIndex: 'Loading briefing list…',
+      loadingBriefing: 'Loading briefing…',
+      loadingPage: 'Loading…',
+      githubSource: 'View source on GitHub ↗',
+      viewOnGithub: 'Open the original on GitHub ↗',
+      errorBriefing: 'Could not load the briefing.',
+      errorIndex: 'Could not load the briefing index.',
+      errorIndexHint: 'Please check the briefings/index.json file.',
+      errorPage: 'Could not load the content.',
+      emptyBriefings: 'No briefings have been added yet.',
+      briefingFallback: 'Briefing',
+      researchEyebrow: 'Deep research',
+      researchTitle: 'Research',
+      researchLede: 'A place for deep-research notes organized by topic.',
+      researchFoot: 'View the research folder on GitHub ↗',
+      experimentsEyebrow: 'Toy projects',
+      experimentsTitle: 'Experiments',
+      experimentsLede: 'A place to freely upload toy projects and small experiments.',
+      experimentsFoot: 'View the experiments folder on GitHub ↗'
+    }
+  };
+
+  function detectLang() {
+    try {
+      var saved = localStorage.getItem(LANG_KEY);
+      if (saved === 'ko' || saved === 'en') return saved;
+    } catch (e) {}
+    var nav = '';
+    try {
+      nav = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    } catch (e) {}
+    var lower = String(nav).toLowerCase();
+    if (lower.indexOf('ko') === 0) return 'ko';
+    if (lower.indexOf('en') === 0) return 'en';
+    return 'ko';
+  }
+
+  var state = {
+    lang: detectLang(),
+    index: null,
+    items: [],
+    mdCache: new Map(),
+    activeDate: null,
+    renderSeq: 0,
+    routeSeq: 0
+  };
+
+  function t(key) {
+    var dict = I18N[state.lang] || I18N.ko;
+    return Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : key;
+  }
+
+  /* ================= theme ================= */
   function currentTheme() { return root.dataset.theme === 'dark' ? 'dark' : 'light'; }
   function applyTheme(theme) {
     root.dataset.theme = theme === 'dark' ? 'dark' : 'light';
     var btn = document.getElementById('theme-toggle');
-    if (btn) {
-      btn.setAttribute('aria-label', root.dataset.theme === 'dark' ? '라이트 테마로 전환' : '다크 테마로 전환');
-    }
+    if (btn) btn.setAttribute('aria-label', t(root.dataset.theme === 'dark' ? 'themeToLight' : 'themeToDark'));
   }
-  applyTheme(currentTheme());
-  document.getElementById('theme-toggle').addEventListener('click', function () {
-    var next = currentTheme() === 'dark' ? 'light' : 'dark';
-    applyTheme(next);
-    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
-  });
 
   /* ================= markdown ================= */
   function escapeHtml(str) {
@@ -473,7 +595,7 @@
     var url = String(raw || '').trim();
     if (!url) return null;
     if (/^(https?:|mailto:)/i.test(url)) return url;
-    if (/^[a-z][a-z0-9+.-]*:/i.test(url)) return null; // javascript:, data: 등 거부
+    if (/^[a-z][a-z0-9+.-]*:/i.test(url)) return null; // reject javascript:, data:, etc.
     return url;
   }
 
@@ -667,6 +789,7 @@
       experiments: document.getElementById('view-experiments')
     },
     tabs: Array.prototype.slice.call(document.querySelectorAll('.tab')),
+    langBtns: Array.prototype.slice.call(document.querySelectorAll('.lang-btn')),
     list: document.getElementById('briefing-list'),
     count: document.getElementById('briefing-count'),
     meta: document.getElementById('briefing-meta'),
@@ -675,16 +798,56 @@
     experimentsReader: document.getElementById('experiments-reader')
   };
 
-  var state = {
-    index: null,
-    items: [],
-    mdCache: new Map(),
-    activeDate: null,
-    renderSeq: 0,
-    routeSeq: 0
-  };
-
   var REPO = 'https://github.com/rookiejava/incubator';
+
+  function applyLangUi() {
+    root.lang = state.lang === 'en' ? 'en' : 'ko';
+
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var k = 0; k < nodes.length; k++) {
+      nodes[k].textContent = t(nodes[k].getAttribute('data-i18n'));
+    }
+    var ariaNodes = document.querySelectorAll('[data-i18n-aria]');
+    for (var a = 0; a < ariaNodes.length; a++) {
+      ariaNodes[a].setAttribute('aria-label', t(ariaNodes[a].getAttribute('data-i18n-aria')));
+    }
+    els.langBtns.forEach(function (btn) {
+      var on = btn.dataset.lang === state.lang;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyTheme(currentTheme());
+
+    if (state.items.length) markActiveItem(state.activeDate);
+  }
+
+  function setLang(lang) {
+    var next = lang === 'en' ? 'en' : 'ko';
+    if (next === state.lang) return;
+    state.lang = next;
+    try { localStorage.setItem(LANG_KEY, next); } catch (e) {}
+    applyLangUi();
+    if (state.items.length) renderList();
+    handleRoute();
+  }
+
+  function formatCount(n) {
+    if (state.lang === 'ko') return n + '개';
+    return n + (n === 1 ? ' item' : ' items');
+  }
+
+  function localizedItem(item, lang) {
+    var loc = (item && item[lang]) || (item && item.ko) || (item && item.en) || item || {};
+    return {
+      date: item.date,
+      category: item.category,
+      weekday: loc.weekday != null ? loc.weekday : item.weekday,
+      title: loc.title != null ? loc.title : item.title,
+      summary: loc.summary != null ? loc.summary : item.summary,
+      path: loc.path != null ? loc.path : item.path,
+      categoryLabel: loc.categoryLabel != null ? loc.categoryLabel : item.categoryLabel
+    };
+  }
 
   function parseRoute() {
     var raw = (location.hash || '').replace(/^#\/?/, '');
@@ -699,10 +862,10 @@
 
   function showView(view) {
     Object.keys(els.views).forEach(function (k) { els.views[k].hidden = (k !== view); });
-    els.tabs.forEach(function (t) {
-      var on = t.dataset.tab === view;
-      t.classList.toggle('active', on);
-      if (on) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+    els.tabs.forEach(function (tab) {
+      var on = tab.dataset.tab === view;
+      tab.classList.toggle('active', on);
+      if (on) tab.setAttribute('aria-current', 'page'); else tab.removeAttribute('aria-current');
     });
   }
 
@@ -738,16 +901,22 @@
     });
   }
 
-  function formatKoreanDate(date) {
+  var EN_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function formatListDate(date) {
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date || '');
     if (!m) return date || '';
+    if (state.lang === 'en') {
+      return EN_MONTHS[Number(m[2]) - 1] + ' ' + Number(m[3]) + ', ' + m[1];
+    }
     return Number(m[2]) + '월 ' + Number(m[3]) + '일';
   }
 
   function renderList() {
     els.list.innerHTML = '';
-    els.count.textContent = state.items.length + '개';
-    state.items.forEach(function (item) {
+    els.count.textContent = formatCount(state.items.length);
+    state.items.forEach(function (raw) {
+      var item = localizedItem(raw, state.lang);
       var a = document.createElement('a');
       a.className = 'briefing-item';
       a.href = '#briefings/' + encodeURIComponent(item.date);
@@ -755,7 +924,7 @@
 
       var dateEl = document.createElement('span');
       dateEl.className = 'bi-date';
-      dateEl.appendChild(document.createTextNode(formatKoreanDate(item.date)));
+      dateEl.appendChild(document.createTextNode(formatListDate(item.date)));
       if (item.weekday) {
         var wd = document.createElement('span');
         wd.className = 'bi-wd';
@@ -771,6 +940,7 @@
 
       els.list.appendChild(a);
     });
+    markActiveItem(state.activeDate);
   }
 
   function markActiveItem(date) {
@@ -781,7 +951,8 @@
     state.activeDate = date;
   }
 
-  function renderBriefing(item) {
+  function renderBriefing(raw) {
+    var item = localizedItem(raw, state.lang);
     markActiveItem(item.date);
     var seq = ++state.renderSeq;
     var itemUrl = REPO + '/blob/main/' + item.path;
@@ -790,7 +961,7 @@
     els.meta.innerHTML = '';
     var chip = document.createElement('span');
     chip.className = 'chip';
-    chip.textContent = item.categoryLabel || 'Briefing';
+    chip.textContent = item.categoryLabel || t('briefingFallback');
     els.meta.appendChild(chip);
 
     var dateLine = document.createElement('span');
@@ -803,11 +974,11 @@
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.className = 'meta-dot';
-    link.textContent = 'GitHub 원문 ↗';
+    link.textContent = t('githubSource');
     els.meta.appendChild(link);
 
     document.title = (item.title || item.date) + ' · incubator';
-    els.reader.innerHTML = '<p class="muted">브리핑을 불러오는 중…</p>';
+    els.reader.innerHTML = '<p class="muted">' + escapeHtml(t('loadingBriefing')) + '</p>';
 
     getMarkdown(item.path).then(function (text) {
       if (seq !== state.renderSeq) return;
@@ -815,24 +986,41 @@
     }).catch(function (err) {
       if (seq !== state.renderSeq) return;
       els.reader.innerHTML =
-        '<div class="error-box"><strong>브리핑을 불러오지 못했어요.</strong>' +
+        '<div class="error-box"><strong>' + escapeHtml(t('errorBriefing')) + '</strong>' +
         '<p>' + escapeHtml(String(err && err.message || err)) + '</p>' +
-        '<p><a href="' + escapeHtml(itemUrl) + '" target="_blank" rel="noopener noreferrer">GitHub에서 원문 보기 ↗</a></p></div>';
+        '<p><a href="' + escapeHtml(itemUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t('viewOnGithub')) + '</a></p></div>';
     });
+  }
+
+  function folderReadmePaths(view, lang) {
+    // Convention: README.md is English, README.ko.md is Korean.
+    if (lang === 'ko') return [view + '/README.ko.md', view + '/README.md'];
+    return [view + '/README.md', view + '/README.ko.md'];
   }
 
   function renderFolderPage(view) {
     var isResearch = view === 'research';
-    var path = view + '/README.md';
     var target = isResearch ? els.researchReader : els.experimentsReader;
-    document.title = (isResearch ? 'Research' : 'Experiments') + ' · incubator';
-    target.innerHTML = '<p class="muted">불러오는 중…</p>';
-    getMarkdown(path).then(function (text) {
+    var seq = ++state.renderSeq;
+    document.title = t(isResearch ? 'researchTitle' : 'experimentsTitle') + ' · incubator';
+    target.innerHTML = '<p class="muted">' + escapeHtml(t('loadingPage')) + '</p>';
+
+    var paths = folderReadmePaths(view, state.lang);
+    function attempt(idx) {
+      return getMarkdown(paths[idx]).catch(function (err) {
+        if (idx + 1 < paths.length) return attempt(idx + 1);
+        throw err;
+      });
+    }
+
+    attempt(0).then(function (text) {
+      if (seq !== state.renderSeq) return;
       var body = text.replace(/^\s*#\s+.*(\n+|$)/, '');
       target.innerHTML = renderMarkdown(body);
     }).catch(function (err) {
+      if (seq !== state.renderSeq) return;
       target.innerHTML =
-        '<div class="error-box"><strong>내용을 불러오지 못했어요.</strong>' +
+        '<div class="error-box"><strong>' + escapeHtml(t('errorPage')) + '</strong>' +
         '<p>' + escapeHtml(String(err && err.message || err)) + '</p></div>';
     });
   }
@@ -850,41 +1038,53 @@
 
     showView('briefings');
     if (!state.index) {
-      els.list.innerHTML = '<div class="list-loading muted">브리핑 목록을 불러오는 중…</div>';
+      els.list.innerHTML = '<div class="list-loading muted">' + escapeHtml(t('loadingIndex')) + '</div>';
     }
 
     loadIndex().then(function () {
       if (seq !== state.routeSeq) return;
       if (!els.list.children.length || els.list.querySelector('.list-loading')) renderList();
 
-      var item = null;
+      var raw = null;
       if (route.date) {
         for (var k = 0; k < state.items.length; k++) {
-          if (state.items[k].date === route.date) { item = state.items[k]; break; }
+          if (state.items[k].date === route.date) { raw = state.items[k]; break; }
         }
       }
-      if (!item) item = state.items[0];
+      if (!raw) raw = state.items[0];
 
-      if (!item) {
+      if (!raw) {
         els.meta.innerHTML = '';
-        els.reader.innerHTML = '<p class="muted">아직 등록된 브리핑이 없어요.</p>';
+        els.reader.innerHTML = '<p class="muted">' + escapeHtml(t('emptyBriefings')) + '</p>';
         return;
       }
-      if (route.date && item.date !== route.date) {
-        try { history.replaceState(null, '', '#briefings/' + encodeURIComponent(item.date)); } catch (e) {}
+      if (route.date && raw.date !== route.date) {
+        try { history.replaceState(null, '', '#briefings/' + encodeURIComponent(raw.date)); } catch (e) {}
       }
-      renderBriefing(item);
+      renderBriefing(raw);
       window.scrollTo(0, 0);
     }).catch(function (err) {
       if (seq !== state.routeSeq) return;
       els.meta.innerHTML = '';
       els.reader.innerHTML =
-        '<div class="error-box"><strong>브리핑 인덱스를 불러오지 못했어요.</strong>' +
+        '<div class="error-box"><strong>' + escapeHtml(t('errorIndex')) + '</strong>' +
         '<p>' + escapeHtml(String(err && err.message || err)) + '</p>' +
-        '<p><code>briefings/index.json</code> 파일을 확인해 주세요.</p></div>';
+        '<p><code>briefings/index.json</code> ' + escapeHtml(t('errorIndexHint')) + '</p></div>';
     });
   }
 
+  /* ================= init ================= */
+  els.langBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () { setLang(btn.dataset.lang); });
+  });
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+  });
+
+  applyLangUi();
+  applyTheme(currentTheme());
   window.addEventListener('hashchange', handleRoute);
   handleRoute();
 })();
