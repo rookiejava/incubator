@@ -18,6 +18,7 @@
 
 | 날짜 | 제목 | 웹 뷰어 | 원문 |
 | --- | --- | --- | --- |
+| 2026-12-17 (목) | 2026-12-17 (목) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/2026-12-17) | [한국어](briefings/generative-ui/2026/12/2026-12-17.md) · [English](briefings/generative-ui/2026/12/2026-12-17.en.md) |
 | 2026-12-16 (수) | 2026-12-16 (수) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/2026-12-16) | [한국어](briefings/generative-ui/2026/12/2026-12-16.md) · [English](briefings/generative-ui/2026/12/2026-12-16.en.md) |
 | 2026-12-15 (화) | 2026-12-15 (화) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/2026-12-15) | [한국어](briefings/generative-ui/2026/12/2026-12-15.md) · [English](briefings/generative-ui/2026/12/2026-12-15.en.md) |
 | 2026-12-14 (월) | 2026-12-14 (월) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/2026-12-14) | [한국어](briefings/generative-ui/2026/12/2026-12-14.md) · [English](briefings/generative-ui/2026/12/2026-12-14.en.md) |

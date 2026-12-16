@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "목",
+        "title": "2026-12-17 (목) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-17.md",
+        "summary": "GitHub Copilot MCP Apps 공개 프리뷰, CopilotKit v1.93.0 CSP 강화, Code2World(HTML GUI 월드 모델), Claude iOS 위젯·Netflix CLCS 사례"
+      },
+      "en": {
+        "weekday": "Thu",
+        "title": "2026-12-17 (Thu) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-17.en.md",
+        "summary": "GitHub Copilot's interactive MCP Apps public preview, CopilotKit v1.93.0 CSP hardening, Code2World's renderable-code GUI world model, and the Claude iOS widgets · Netflix CLCS case studies"
+      }
+    },
     {
       "date": "2026-12-16",
       "category": "generative-ui",
