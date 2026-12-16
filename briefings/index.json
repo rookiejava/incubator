@@ -1,0 +1,32 @@
+{
+  "updated": "2026-12-16",
+  "items": [
+    {
+      "date": "2026-12-16",
+      "weekday": "수",
+      "title": "2026-12-16 (수) 생성형 UI 동향",
+      "category": "generative-ui",
+      "categoryLabel": "생성형 UI 동향",
+      "path": "briefings/generative-ui/2026/12/2026-12-16.md",
+      "summary": "A2UI Express + Gemma 4 로컬 모델 가이드, LittlePress 1.0·pi-kit 공개, Digital Bridge 적응형 UI, ChatGPT Intelligent UI 모델별 격차"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "화",
+      "title": "2026-12-15 (화) 생성형 UI 동향",
+      "category": "generative-ui",
+      "categoryLabel": "생성형 UI 동향",
+      "path": "briefings/generative-ui/2026/12/2026-12-15.md",
+      "summary": "MCP server vs MCP App, A2UI vs MCP Apps 철학 대비, OpenUI 급부상, ReGenUI-Bench '초기 화면 착시', Pickle·Muse·Dots 비교"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "월",
+      "title": "2026-12-14 (월) 생성형 UI 동향",
+      "category": "generative-ui",
+      "categoryLabel": "생성형 UI 동향",
+      "path": "briefings/generative-ui/2026/12/2026-12-14.md",
+      "summary": "A2UI 1.0 실전 설계, 코딩 에이전트 5종 MCP Apps 지원, CopilotKit OpenBot, InterA11y 접근성 검증, '챗 창 안의 앱' 경쟁"
+    }
+  ]
+}
