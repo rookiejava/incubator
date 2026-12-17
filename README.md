@@ -18,6 +18,7 @@
 
 | Date | Title | Viewer | Original |
 | --- | --- | --- | --- |
+| 2026-12-18 (Fri) | 2026-12-18 (Fri) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/2026-12-18) | [English](briefings/generative-ui/2026/12/2026-12-18.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-18.md) |
 | 2026-12-17 (Thu) | 2026-12-17 (Thu) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/2026-12-17) | [English](briefings/generative-ui/2026/12/2026-12-17.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-17.md) |
 | 2026-12-16 (Wed) | 2026-12-16 (Wed) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/2026-12-16) | [English](briefings/generative-ui/2026/12/2026-12-16.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-16.md) |
 | 2026-12-15 (Tue) | 2026-12-15 (Tue) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/2026-12-15) | [English](briefings/generative-ui/2026/12/2026-12-15.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-15.md) |

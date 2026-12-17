@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "금",
+        "title": "2026-12-18 (금) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-18.md",
+        "summary": "FastMCP GenerativeUI Pyodide 샌드박스, A2UI v1.0 양방향 스펙, json-render Agent Skills, DuplexGUI·Coral 벤치마크, Bitflix Discover 인챗 스트리밍 UI"
+      },
+      "en": {
+        "weekday": "Fri",
+        "title": "2026-12-18 (Fri) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-18.en.md",
+        "summary": "FastMCP's GenerativeUI Pyodide sandbox, A2UI v1.0 bidirectional messaging spec, json-render Agent Skills, DuplexGUI and Coral benchmarks, and Bitmovin's Bitflix Discover in-chat streaming UI"
+      }
+    },
     {
       "date": "2026-12-17",
       "category": "generative-ui",
