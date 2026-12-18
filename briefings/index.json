@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-19",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "토",
+        "title": "2026-12-19 (토) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-19.md",
+        "summary": "Google MCP Toolbox v1.21.0 MCP Apps 공식 지원, OpenAI Intelligent UI 3단 아키텍처 공개, OpenUI Rust GPUI 네이티브 렌더러, CoGraph·GCFSim"
+      },
+      "en": {
+        "weekday": "Sat",
+        "title": "2026-12-19 (Sat) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-19.en.md",
+        "summary": "Google MCP Toolbox v1.21.0 official MCP Apps support, OpenAI's Intelligent UI 3-layer architecture, OpenUI native Rust GPUI renderer, CoGraph and GCFSim"
+      }
+    },
+    {
       "date": "2026-12-18",
       "category": "agentic-ai",
       "ko": {
