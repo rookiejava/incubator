@@ -32,6 +32,9 @@
     --accent: #2563eb;
     --accent-soft: #eff6ff;
     --accent-border: #bfdbfe;
+    --cat2: #7c3aed;
+    --cat2-soft: #f5f3ff;
+    --cat2-border: #ddd6fe;
     --code-bg: #f3f5f8;
     --code-text: #24292f;
     --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 1px 3px rgba(16, 24, 40, .07);
@@ -52,6 +55,9 @@
     --accent: #6ea8fe;
     --accent-soft: #16263d;
     --accent-border: #2d4a73;
+    --cat2: #b69cff;
+    --cat2-soft: #241b3b;
+    --cat2-border: #4a3a7a;
     --code-bg: #1c232d;
     --code-text: #e6edf3;
     --shadow: none;
@@ -191,6 +197,23 @@
   }
   .sidebar-title { font-size: 12.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--text-muted); }
   .sidebar-count { font-size: 12px; color: var(--text-muted); }
+  .category-filter {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    padding: 0 2px 12px;
+  }
+  .filter-btn {
+    font: inherit;
+    font-size: 12.5px; font-weight: 600; line-height: 1.4;
+    padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elev); color: var(--text-muted);
+    white-space: nowrap; cursor: pointer;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .filter-btn:hover { color: var(--text); border-color: var(--border-strong); }
+  .filter-btn.active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .filter-btn[data-filter="agentic-ai"].active { background: var(--cat2-soft); border-color: var(--cat2-border); color: var(--cat2); }
+  .filter-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .briefing-list { display: flex; flex-direction: column; gap: 6px; }
   .briefing-item {
     display: flex; flex-direction: column; gap: 3px;
@@ -202,6 +225,7 @@
   }
   .briefing-item:hover { background: var(--bg-soft); text-decoration: none; }
   .briefing-item.active { background: var(--accent-soft); border-color: var(--accent-border); }
+  .briefing-item.active[data-category="agentic-ai"] { background: var(--cat2-soft); border-color: var(--cat2-border); }
   .bi-date { font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
   .bi-wd {
     font-size: 11px; font-weight: 600;
@@ -214,8 +238,24 @@
     font-size: 12.5px; line-height: 1.5; color: var(--text-muted);
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
+  .bi-cat {
+    align-self: flex-start;
+    display: inline-block;
+    font-size: 11px; font-weight: 700; line-height: 1.5;
+    padding: 1px 8px; border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-soft); color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .bi-cat[data-category="generative-ui"] { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .bi-cat[data-category="agentic-ai"] { background: var(--cat2-soft); border-color: var(--cat2-border); color: var(--cat2); }
+  .briefing-item.active .bi-cat { background: var(--bg-elev); }
   .sidebar-link { display: inline-block; margin-top: 14px; padding: 0 6px; font-size: 12.5px; color: var(--text-muted); }
   .list-loading { padding: 12px 14px; font-size: 13px; }
+  .list-empty {
+    padding: 12px 14px; font-size: 12.5px; line-height: 1.5;
+    border: 1px dashed var(--border-strong); border-radius: 12px;
+  }
 
   .content { min-width: 0; }
   .content-meta {
@@ -228,6 +268,9 @@
     padding: 3px 10px; border-radius: 999px;
     background: var(--accent-soft); color: var(--accent);
     font-weight: 600; border: 1px solid var(--accent-border);
+  }
+  .content-meta .chip[data-category="agentic-ai"] {
+    background: var(--cat2-soft); color: var(--cat2); border-color: var(--cat2-border);
   }
   .content-meta .meta-dot::before { content: "·"; margin-right: 8px; color: var(--border-strong); }
   .content-meta a { color: var(--text-muted); }
@@ -358,7 +401,18 @@
       border-color: var(--border); background: var(--bg-elev);
     }
     .briefing-item.active { border-color: var(--accent); background: var(--accent-soft); }
+    .briefing-item.active[data-category="agentic-ai"] { border-color: var(--cat2); background: var(--cat2-soft); }
     .bi-sum { display: none; }
+    .bi-cat, .briefing-item.active .bi-cat {
+      border: none; background: transparent; padding: 0;
+      font-size: 11.5px; font-weight: 600;
+    }
+    .category-filter {
+      flex-wrap: nowrap; overflow-x: auto; padding: 0 2px 8px;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    }
+    .category-filter::-webkit-scrollbar { display: none; }
+    .filter-btn { flex: 0 0 auto; }
     .sidebar-link { display: none; }
     .md { font-size: 16px; line-height: 1.75; }
     .md h1 { font-size: 1.42rem; }
@@ -428,8 +482,13 @@
   <section id="view-briefings" class="view briefings-layout" hidden>
     <aside class="sidebar" aria-label="브리핑 목록" data-i18n-aria="sidebarAria">
       <div class="sidebar-head">
-        <span class="sidebar-title" id="sidebar-title" data-i18n="sidebarTitle">생성형 UI 동향</span>
+        <span class="sidebar-title" id="sidebar-title" data-i18n="sidebarTitle">데일리 브리핑</span>
         <span class="sidebar-count" id="briefing-count"></span>
+      </div>
+      <div class="category-filter" id="category-filter" role="group" aria-label="카테고리 필터" data-i18n-aria="filterAria">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="filterAll">전체</button>
+        <button type="button" class="filter-btn" data-filter="generative-ui" aria-pressed="false" data-i18n="filterGenerativeUi">생성형 UI</button>
+        <button type="button" class="filter-btn" data-filter="agentic-ai" aria-pressed="false" data-i18n="filterAgenticAi">AI OS · 에이전트</button>
       </div>
       <nav id="briefing-list" class="briefing-list"></nav>
       <a class="sidebar-link" href="https://github.com/rookiejava/incubator" target="_blank" rel="noopener noreferrer" data-i18n="repoLink">GitHub 저장소 ↗</a>
@@ -481,8 +540,14 @@
 
   var I18N = {
     ko: {
-      sidebarTitle: '생성형 UI 동향',
+      sidebarTitle: '데일리 브리핑',
       sidebarAria: '브리핑 목록',
+      filterAria: '카테고리 필터',
+      filterAll: '전체',
+      filterGenerativeUi: '생성형 UI',
+      filterAgenticAi: 'AI OS · 에이전트',
+      categoryLabelGenerativeUi: '생성형 UI 동향',
+      categoryLabelAgenticAi: 'AI OS · 에이전트 동향',
       repoLink: 'GitHub 저장소 ↗',
       brandHome: 'incubator 홈',
       navLabel: '영역',
@@ -502,6 +567,8 @@
       errorIndexHint: 'briefings/index.json 파일을 확인해 주세요.',
       errorPage: '내용을 불러오지 못했어요.',
       emptyBriefings: '아직 등록된 브리핑이 없어요.',
+      emptyCategoryList: '아직 이 카테고리의 브리핑이 없어요.',
+      emptyCategory: '아직 이 카테고리에 등록된 브리핑이 없어요. 첫 브리핑이 올라오면 여기에 표시됩니다.',
       briefingFallback: '브리핑',
       researchEyebrow: '딥리서치',
       researchTitle: 'Research',
@@ -513,8 +580,14 @@
       experimentsFoot: 'GitHub에서 experiments 폴더 보기 ↗'
     },
     en: {
-      sidebarTitle: 'Generative UI Briefings',
+      sidebarTitle: 'Daily Briefings',
       sidebarAria: 'Briefing list',
+      filterAria: 'Category filter',
+      filterAll: 'All',
+      filterGenerativeUi: 'Generative UI',
+      filterAgenticAi: 'AI OS & Agents',
+      categoryLabelGenerativeUi: 'Generative UI Briefing',
+      categoryLabelAgenticAi: 'AI OS & Agents Briefing',
       repoLink: 'GitHub repository ↗',
       brandHome: 'incubator home',
       navLabel: 'Sections',
@@ -534,6 +607,8 @@
       errorIndexHint: 'Please check the briefings/index.json file.',
       errorPage: 'Could not load the content.',
       emptyBriefings: 'No briefings have been added yet.',
+      emptyCategoryList: 'No briefings in this category yet.',
+      emptyCategory: 'No briefings in this category yet. The first one will appear here as soon as it is added.',
       briefingFallback: 'Briefing',
       researchEyebrow: 'Deep research',
       researchTitle: 'Research',
@@ -566,14 +641,59 @@
     index: null,
     items: [],
     mdCache: new Map(),
-    activeDate: null,
+    activeKey: null,
+    filter: 'all',
     renderSeq: 0,
     routeSeq: 0
+  };
+
+  /* ================= categories ================= */
+  // Filter ids shown in the sidebar. `all` is the unfiltered view.
+  var CATEGORY_I18N = {
+    'generative-ui': 'filterGenerativeUi',
+    'agentic-ai': 'filterAgenticAi'
+  };
+  var CATEGORY_LABEL_I18N = {
+    'generative-ui': 'categoryLabelGenerativeUi',
+    'agentic-ai': 'categoryLabelAgenticAi'
   };
 
   function t(key) {
     var dict = I18N[state.lang] || I18N.ko;
     return Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : key;
+  }
+
+  function isCategoryId(id) {
+    return Object.prototype.hasOwnProperty.call(CATEGORY_I18N, id);
+  }
+
+  function categoryName(id) {
+    return isCategoryId(id) ? t(CATEGORY_I18N[id]) : (id || '');
+  }
+
+  function categoryBadge(raw) {
+    var id = (raw && raw.category) || '';
+    if (isCategoryId(id)) return categoryName(id);
+    var loc = localizedItem(raw, state.lang);
+    return loc.categoryLabel || id || t('briefingFallback');
+  }
+
+  function categoryDetailLabel(raw) {
+    var loc = localizedItem(raw, state.lang);
+    if (loc.categoryLabel) return loc.categoryLabel;
+    var id = (raw && raw.category) || '';
+    if (isCategoryId(id)) return t(CATEGORY_LABEL_I18N[id]);
+    return categoryBadge(raw);
+  }
+
+  function itemKey(raw) {
+    return (raw.category || '') + '/' + raw.date;
+  }
+
+  function itemHash(raw) {
+    return raw.category
+      ? '#briefings/' + encodeURIComponent(raw.category) + '/' + encodeURIComponent(raw.date)
+      : '#briefings/' + encodeURIComponent(raw.date);
   }
 
   /* ================= theme ================= */
@@ -790,6 +910,7 @@
     },
     tabs: Array.prototype.slice.call(document.querySelectorAll('.tab')),
     langBtns: Array.prototype.slice.call(document.querySelectorAll('.lang-btn')),
+    filterBtns: Array.prototype.slice.call(document.querySelectorAll('.filter-btn')),
     list: document.getElementById('briefing-list'),
     count: document.getElementById('briefing-count'),
     meta: document.getElementById('briefing-meta'),
@@ -818,7 +939,21 @@
     });
     applyTheme(currentTheme());
 
-    if (state.items.length) markActiveItem(state.activeDate);
+    syncFilterUi();
+    if (state.items.length) markActiveItem(state.activeKey);
+  }
+
+  function syncFilterUi() {
+    els.filterBtns.forEach(function (btn) {
+      var on = btn.dataset.filter === state.filter;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function setFilter(filter) {
+    state.filter = (filter === 'all' || isCategoryId(filter)) ? filter : 'all';
+    syncFilterUi();
   }
 
   function setLang(lang) {
@@ -856,7 +991,12 @@
     });
     if (parts[0] === 'research') return { view: 'research' };
     if (parts[0] === 'experiments') return { view: 'experiments' };
-    if (parts[0] === 'briefings' && parts[1]) return { view: 'briefings', date: parts[1] };
+    if (parts[0] === 'briefings' && parts[1]) {
+      // Canonical: #briefings/<category>/<date>  ·  #briefings/<category> (category view)
+      if (isCategoryId(parts[1])) return { view: 'briefings', category: parts[1], date: parts[2] || null };
+      // Legacy date-only links: #briefings/<date>
+      return { view: 'briefings', date: parts[1] };
+    }
     return { view: 'briefings', date: null };
   }
 
@@ -912,15 +1052,69 @@
     return Number(m[2]) + '월 ' + Number(m[3]) + '일';
   }
 
+  function filteredItems() {
+    if (state.filter === 'all') return state.items;
+    return state.items.filter(function (raw) { return (raw.category || '') === state.filter; });
+  }
+
+  function findItem(category, date) {
+    for (var k = 0; k < state.items.length; k++) {
+      var it = state.items[k];
+      if (it.date === date && (!category || it.category === category)) return it;
+    }
+    return null;
+  }
+
+  // Date-only links predate the category field: prefer the generative-ui briefing for that date.
+  function findLegacyItem(date) {
+    var fallback = null;
+    for (var k = 0; k < state.items.length; k++) {
+      var it = state.items[k];
+      if (it.date !== date) continue;
+      if (it.category === 'generative-ui') return it;
+      if (!fallback) fallback = it;
+    }
+    return fallback;
+  }
+
+  function newestInCategory(category) {
+    for (var k = 0; k < state.items.length; k++) {
+      if ((state.items[k].category || '') === category) return state.items[k];
+    }
+    return null;
+  }
+
+  function findActiveItem() {
+    if (!state.activeKey) return null;
+    for (var k = 0; k < state.items.length; k++) {
+      if (itemKey(state.items[k]) === state.activeKey) return state.items[k];
+    }
+    return null;
+  }
+
   function renderList() {
     els.list.innerHTML = '';
-    els.count.textContent = formatCount(state.items.length);
-    state.items.forEach(function (raw) {
+    els.list.dataset.filter = state.filter;
+    var items = filteredItems();
+    els.count.textContent = formatCount(items.length);
+
+    if (!items.length) {
+      var empty = document.createElement('div');
+      empty.className = 'list-empty muted';
+      empty.textContent = state.filter === 'all' ? t('emptyBriefings') : t('emptyCategoryList');
+      els.list.appendChild(empty);
+      markActiveItem(state.activeKey);
+      return;
+    }
+
+    items.forEach(function (raw) {
       var item = localizedItem(raw, state.lang);
       var a = document.createElement('a');
       a.className = 'briefing-item';
-      a.href = '#briefings/' + encodeURIComponent(item.date);
+      a.href = itemHash(raw);
+      a.dataset.key = itemKey(raw);
       a.dataset.date = item.date;
+      a.dataset.category = raw.category || '';
 
       var dateEl = document.createElement('span');
       dateEl.className = 'bi-date';
@@ -938,22 +1132,28 @@
       sum.textContent = item.summary || '';
       a.appendChild(sum);
 
+      var badge = document.createElement('span');
+      badge.className = 'bi-cat';
+      badge.dataset.category = raw.category || '';
+      badge.textContent = categoryBadge(raw);
+      a.appendChild(badge);
+
       els.list.appendChild(a);
     });
-    markActiveItem(state.activeDate);
+    markActiveItem(state.activeKey);
   }
 
-  function markActiveItem(date) {
+  function markActiveItem(key) {
     var kids = els.list.children;
     for (var k = 0; k < kids.length; k++) {
-      kids[k].classList.toggle('active', kids[k].dataset.date === date);
+      kids[k].classList.toggle('active', !!key && kids[k].dataset.key === key);
     }
-    state.activeDate = date;
+    state.activeKey = key || null;
   }
 
   function renderBriefing(raw) {
     var item = localizedItem(raw, state.lang);
-    markActiveItem(item.date);
+    markActiveItem(itemKey(raw));
     var seq = ++state.renderSeq;
     var itemUrl = REPO + '/blob/main/' + item.path;
 
@@ -961,7 +1161,8 @@
     els.meta.innerHTML = '';
     var chip = document.createElement('span');
     chip.className = 'chip';
-    chip.textContent = item.categoryLabel || t('briefingFallback');
+    if (raw.category) chip.dataset.category = raw.category;
+    chip.textContent = categoryDetailLabel(raw);
     els.meta.appendChild(chip);
 
     var dateLine = document.createElement('span');
@@ -1025,6 +1226,72 @@
     });
   }
 
+  function categoryReadmePaths(category) {
+    var base = 'briefings/' + category + '/';
+    // Convention: README.md is English, README.ko.md is Korean.
+    if (state.lang === 'ko') return [base + 'README.ko.md', base + 'README.md'];
+    return [base + 'README.md', base + 'README.ko.md'];
+  }
+
+  // A category filter with no briefings yet: show the track guide from briefings/<category>/README.
+  function renderCategoryEmpty(category) {
+    var seq = ++state.renderSeq;
+    state.activeKey = null;
+    document.title = categoryName(category) + ' · incubator';
+    els.meta.innerHTML = '';
+    els.reader.innerHTML = '<p class="muted">' + escapeHtml(t('emptyCategory')) + '</p>';
+    markActiveItem(null);
+
+    var paths = categoryReadmePaths(category);
+    function attempt(idx) {
+      return getMarkdown(paths[idx]).catch(function (err) {
+        if (idx + 1 < paths.length) return attempt(idx + 1);
+        throw err;
+      });
+    }
+    attempt(0).then(function (text) {
+      if (seq !== state.renderSeq) return;
+      var body = text.replace(/^\s*#\s+.*(\n+|$)/, '');
+      els.reader.innerHTML = '<p class="muted">' + escapeHtml(t('emptyCategory')) + '</p>\n' + renderMarkdown(body);
+    }).catch(function () {
+      // The plain message above is enough when the track guide is not available.
+    });
+  }
+
+  function ensureList() {
+    if (els.list.dataset.filter !== state.filter || !els.list.children.length || els.list.querySelector('.list-loading')) {
+      renderList();
+    }
+  }
+
+  function applyFilter(filter) {
+    var next = (filter === 'all' || isCategoryId(filter)) ? filter : 'all';
+    if (next === state.filter) return;
+    setFilter(next);
+
+    if (next === 'all') {
+      if (!state.activeKey && state.items.length) {
+        // Coming back from an empty category view: show the newest briefing again.
+        if (location.hash && location.hash !== '#briefings') location.hash = '#briefings';
+        else handleRoute();
+      } else {
+        ensureList();
+      }
+      return;
+    }
+
+    var active = findActiveItem();
+    if (active && (active.category || '') === next) {
+      ensureList();
+      return;
+    }
+
+    var first = newestInCategory(next);
+    var hash = first ? itemHash(first) : '#briefings/' + encodeURIComponent(next);
+    if (location.hash === hash) handleRoute();
+    else location.hash = hash;
+  }
+
   function handleRoute() {
     var seq = ++state.routeSeq;
     var route = parseRoute();
@@ -1043,24 +1310,46 @@
 
     loadIndex().then(function () {
       if (seq !== state.routeSeq) return;
-      if (!els.list.children.length || els.list.querySelector('.list-loading')) renderList();
 
       var raw = null;
-      if (route.date) {
-        for (var k = 0; k < state.items.length; k++) {
-          if (state.items[k].date === route.date) { raw = state.items[k]; break; }
+      var canonicalHash = null;
+
+      if (route.category) {
+        if (route.date) raw = findItem(route.category, route.date);
+        if (!raw) raw = newestInCategory(route.category);
+
+        if (!raw) {
+          // The category exists (it has a folder and a guide) but no briefings have landed yet.
+          setFilter(route.category);
+          ensureList();
+          renderCategoryEmpty(route.category);
+          window.scrollTo(0, 0);
+          return;
         }
+        canonicalHash = itemHash(raw);
+      } else if (route.date) {
+        raw = findLegacyItem(route.date);
+        if (raw) canonicalHash = itemHash(raw);
       }
+
       if (!raw) raw = state.items[0];
 
       if (!raw) {
+        setFilter('all');
+        ensureList();
         els.meta.innerHTML = '';
         els.reader.innerHTML = '<p class="muted">' + escapeHtml(t('emptyBriefings')) + '</p>';
         return;
       }
-      if (route.date && raw.date !== route.date) {
-        try { history.replaceState(null, '', '#briefings/' + encodeURIComponent(raw.date)); } catch (e) {}
+
+      if (canonicalHash && location.hash !== canonicalHash) {
+        try { history.replaceState(null, '', canonicalHash); } catch (e) {}
       }
+
+      // A briefing outside the current filter always resets the list to "All" so the open item stays visible.
+      if (state.filter !== 'all' && (raw.category || '') !== state.filter) setFilter('all');
+
+      ensureList();
       renderBriefing(raw);
       window.scrollTo(0, 0);
     }).catch(function (err) {
@@ -1076,6 +1365,9 @@
   /* ================= init ================= */
   els.langBtns.forEach(function (btn) {
     btn.addEventListener('click', function () { setLang(btn.dataset.lang); });
+  });
+  els.filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFilter(btn.dataset.filter); });
   });
   document.getElementById('theme-toggle').addEventListener('click', function () {
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
