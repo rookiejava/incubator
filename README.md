@@ -30,7 +30,7 @@
 
 | Date | Title | Viewer | Original |
 | --- | --- | --- | --- |
-| — | _No briefings yet — the first daily briefing arrives on the morning of 2026-12-19 (Sat)._ | — | — |
+| 2026-12-18 (Fri) | 2026-12-18 (Fri) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-18) | [English](briefings/agentic-ai/2026/12/2026-12-18.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-18.md) |
 
 ## GitHub Pages viewer
 

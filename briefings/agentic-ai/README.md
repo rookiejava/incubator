@@ -4,7 +4,7 @@
 
 Daily briefings for the **AI OS & Autonomous/Proactive Agents** track.
 
-- One briefing a day at 7:00 a.m. (Asia/Seoul), alongside the Generative UI briefing. The first issue lands on the morning of 2026-12-19 (Sat).
+- One briefing a day at 7:00 a.m. (Asia/Seoul), alongside the Generative UI briefing. The track opened with the 2026-12-18 (Fri) issue.
 - File layout: `briefings/agentic-ai/YYYY/MM/YYYY-MM-DD.md` (Korean) with the English translation alongside as `YYYY-MM-DD.en.md`.
 - The date-sorted list lives in [`briefings/index.json`](../index.json) with `"category": "agentic-ai"`, and the **AI OS & Agents** filter in the web viewer collects them.
 

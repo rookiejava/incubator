@@ -4,7 +4,7 @@
 
 **AI OS · 자율형/능동형 에이전트** 트랙의 데일리 브리핑을 쌓아 두는 폴더입니다.
 
-- 매일 아침 7시(Asia/Seoul), 생성형 UI 브리핑과 함께 한 편씩 올라옵니다. 첫 브리핑은 2026-12-19(토) 아침에 올라옵니다.
+- 매일 아침 7시(Asia/Seoul), 생성형 UI 브리핑과 함께 한 편씩 올라옵니다. 첫 브리핑은 2026-12-18(금)에 올라왔습니다.
 - 파일 경로: `briefings/agentic-ai/YYYY/MM/YYYY-MM-DD.md`(한국어)와 같은 위치의 영어 번역 `YYYY-MM-DD.en.md`
 - 날짜별 목록은 [`briefings/index.json`](../index.json)에 `"category": "agentic-ai"` 항목으로 등록하며, 웹 뷰어의 **AI OS · 에이전트** 필터에서 모아 봅니다.
 

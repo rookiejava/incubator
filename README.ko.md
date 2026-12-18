@@ -30,7 +30,7 @@
 
 | 날짜 | 제목 | 웹 뷰어 | 원문 |
 | --- | --- | --- | --- |
-| — | _아직 브리핑이 없어요 — 첫 데일리 브리핑은 2026-12-19(토) 아침에 올라옵니다._ | — | — |
+| 2026-12-18 (금) | 2026-12-18 (금) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-18) | [한국어](briefings/agentic-ai/2026/12/2026-12-18.md) · [English](briefings/agentic-ai/2026/12/2026-12-18.en.md) |
 
 ## GitHub Pages 뷰어
 
