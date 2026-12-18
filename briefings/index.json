@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "토",
+        "title": "2026-12-19 (토) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-19.md",
+        "summary": "OpenAI Skydive Windows 롤아웃·Plus/Business 체험 확대, OpenHands v1.55.0 QR 페어링, openai-agents-python v0.28.0 A2AClient 탑재, The Delegation Paradox·17개 프레임워크 실측"
+      },
+      "en": {
+        "weekday": "Sat",
+        "title": "2026-12-19 (Sat) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-19.en.md",
+        "summary": "OpenAI Skydive's Windows rollout and Plus/Business trial expansion, OpenHands v1.55.0 QR pairing, openai-agents-python v0.28.0 A2AClient support, The Delegation Paradox and a 17-framework benchmark"
+      }
+    },
     {
       "date": "2026-12-18",
       "category": "agentic-ai",
