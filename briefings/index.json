@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-20",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "일",
+        "title": "2026-12-20 (일) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-20.md",
+        "summary": "NVIDIA NOCA 5대 보안 제어, Meta CTO 에이전트 플랫폼 선언·Skydive 풀듀플렉스, LangChain 지속형 에이전트 패턴·Claude Duet 150개국 오픈, Google Agents CLI 템플릿·NovaFabric Run Capsule, Claude Code 2.1.353·MCP Python SDK 2.4·QoderWake Groups·DMCV-RAG"
+      },
+      "en": {
+        "weekday": "Sun",
+        "title": "2026-12-20 (Sun) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-20.en.md",
+        "summary": "NVIDIA NOCA's five security controls, Meta CTO's agent-platform declaration and Skydive full-duplex analysis, LangChain persistent agent patterns and Claude Duet's 150-country launch, Google Agents CLI templates and NovaFabric Run Capsule, Claude Code 2.1.353, MCP Python SDK 2.4, QoderWake Groups and DMCV-RAG"
+      }
+    },
+    {
+      "date": "2026-12-20",
       "category": "generative-ui",
       "ko": {
         "weekday": "일",
