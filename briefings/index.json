@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "date": "2026-12-20",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "일",
+        "title": "2026-12-20 (일) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-20.md",
+        "summary": "MCP Apps 다운로드 보안 권고·Inspector 2.20.0 패치, A2UI v1.0 라이브 연동, CopilotKit Learning SDK, GSVPO·NebulaGuard, Claude MCP Skills GA·OpenAI Intelligent UI 비하인드"
+      },
+      "en": {
+        "weekday": "Sun",
+        "title": "2026-12-20 (Sun) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-20.en.md",
+        "summary": "MCP Apps download-file security advisory and Inspector 2.20.0 patch, A2UI v1.0 live A2A integration, CopilotKit Learning SDK, GSVPO and NebulaGuard, Claude MCP Skills GA and the OpenAI Intelligent UI behind-the-scenes"
+      }
+    },
     {
       "date": "2026-12-19",
       "category": "agentic-ai",
