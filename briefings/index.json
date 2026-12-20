@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-21",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "월",
+        "title": "2026-12-21 (월) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-21.md",
+        "summary": "Open Skydive v0.6.3·Freefall 34.9k 스타, NOCA 런타임, Claude Duet 보안·상시 대기 5대 프리미티브, AG-UI 1.0·CrewAI 1.15.54, 자격증명 무노출 아키텍처 & Nemotron-3-30B"
+      },
+      "en": {
+        "weekday": "Mon",
+        "title": "2026-12-21 (Mon) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-21.en.md",
+        "summary": "Open Skydive v0.6.3 and Freefall's 34.9k stars, NOCA runtime internals, Claude Duet security and the five primitives for always-on agents, AG-UI 1.0 and CrewAI 1.15.54, a credential-free agent architecture and Nemotron-3-30B"
+      }
+    },
+    {
+      "date": "2026-12-21",
       "category": "generative-ui",
       "ko": {
         "weekday": "월",
