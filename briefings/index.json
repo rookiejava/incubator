@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "월",
+        "title": "2026-12-21 (월) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-21.md",
+        "summary": "Moon A2UI v0.2.1·Genie One MCP Apps, CopilotKit RN·OpenUI 스킬, 하이브리드 UI 연구, 삼성 One UI 9.5 Beta 3(Pickle 등 20개 에이전트 UI) 및 OpenAI Intelligent UI 분석"
+      },
+      "en": {
+        "weekday": "Mon",
+        "title": "2026-12-21 (Mon) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-21.en.md",
+        "summary": "Moon A2UI v0.2.1 and Genie One MCP Apps, CopilotKit React Native and OpenUI agent skill, hybrid AI interface research, Samsung One UI 9.5 Beta 3's 20-agent UI including Pickle, and OpenAI Intelligent UI analysis"
+      }
+    },
     {
       "date": "2026-12-20",
       "category": "agentic-ai",
