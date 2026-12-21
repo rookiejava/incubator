@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-22",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "화",
+        "title": "2026-12-22 (화) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-22.md",
+        "summary": "Anthropic Claude Opus 5.6·Sonnet 5.6 출시(Claude Duet 탑재), Skydive vs Duet 비교, Sandswap/SnapWeave/OS-Native Agents, OpenAI Agents SDK 0.28.0 A2A·MCP 승인 등"
+      },
+      "en": {
+        "weekday": "Tue",
+        "title": "2026-12-22 (Tue) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-22.en.md",
+        "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 rolling into Claude Duet, Skydive vs Duet comparison, Sandswap and SnapWeave sandboxing, OS-Native Agents, and OpenAI Agents SDK 0.28.0 A2A and per-agent MCP approvals"
+      }
+    },
+    {
+      "date": "2026-12-22",
       "category": "generative-ui",
       "ko": {
         "weekday": "화",
