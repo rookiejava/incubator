@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "화",
+        "title": "2026-12-22 (화) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-22.md",
+        "summary": "Google a2ui-agent-experimental(입력 토큰 12배 절감), AG-UI release/2026-12-20, Shopify Labs Shell, Meta Muse Shared Spaces·Network"
+      },
+      "en": {
+        "weekday": "Tue",
+        "title": "2026-12-22 (Tue) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-22.en.md",
+        "summary": "Google a2ui-agent-experimental (12x fewer input tokens), AG-UI release/2026-12-20, Shopify Labs Shell, and Meta Muse Shared Spaces & Network"
+      }
+    },
     {
       "date": "2026-12-21",
       "category": "agentic-ai",
