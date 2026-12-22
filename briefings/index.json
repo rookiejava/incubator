@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-23",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "수",
+        "title": "2026-12-23 (수) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-23.md",
+        "summary": "AG-UI 1.0.7 복사 예산·리다이렉트 차단, MCP Apps(M365 Copilot 채택), Pi Roam, OGen·IntentLoc·Memento, Meta 3As·Google Neural Expressive·ChatGPT Intelligent UI·CarPlay 10종 확대"
+      },
+      "en": {
+        "weekday": "Wed",
+        "title": "2026-12-23 (Wed) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-23.en.md",
+        "summary": "AG-UI 1.0.7 copy budget and redirect blocking, MCP Apps adoption including Microsoft 365 Copilot, Pi Roam, OGen·IntentLoc·Memento, Meta 3As, Google Neural Expressive, ChatGPT Intelligent UI limits, and CarPlay's 10 chatbot apps"
+      }
+    },
+    {
       "date": "2026-12-22",
       "category": "agentic-ai",
       "ko": {
