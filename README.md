@@ -30,11 +30,11 @@
 
 | Date | Title | Viewer | Original |
 | --- | --- | --- | --- |
+| 2026-12-23 (Wed) | 2026-12-23 (Wed) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-23) | [English](briefings/agentic-ai/2026/12/2026-12-23.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-23.md) |
 | 2026-12-22 (Tue) | 2026-12-22 (Tue) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-22) | [English](briefings/agentic-ai/2026/12/2026-12-22.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-22.md) |
 | 2026-12-21 (Mon) | 2026-12-21 (Mon) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-21) | [English](briefings/agentic-ai/2026/12/2026-12-21.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-21.md) |
 | 2026-12-20 (Sun) | 2026-12-20 (Sun) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-20) | [English](briefings/agentic-ai/2026/12/2026-12-20.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-20.md) |
 | 2026-12-19 (Sat) | 2026-12-19 (Sat) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-19) | [English](briefings/agentic-ai/2026/12/2026-12-19.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-19.md) |
-| 2026-12-18 (Fri) | 2026-12-18 (Fri) AI OS & Agents Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-18) | [English](briefings/agentic-ai/2026/12/2026-12-18.en.md) · [한국어](briefings/agentic-ai/2026/12/2026-12-18.md) |
 
 ## GitHub Pages viewer
 

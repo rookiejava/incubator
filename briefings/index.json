@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "수",
+        "title": "2026-12-23 (수) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-23.md",
+        "summary": "micro1의 OpenHands 1억 달러+ 인수, OpenAI Agents SDK v0.29 A2A 서버·MCP Events 실서비스 진입, NVIDIA NOCA·AETHERCLAW 격리 구조, LangChain 지속형 에이전트 6대 패턴과 Assay·ProcPilot·Organizational AGI 연구 정리"
+      },
+      "en": {
+        "weekday": "Wed",
+        "title": "2026-12-23 (Wed) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-23.en.md",
+        "summary": "micro1 acquires OpenHands for $100M+, OpenAI Agents SDK v0.29 adds an A2A server and MCP Events go live, NVIDIA NOCA and AETHERCLAW isolation architectures, LangChain's six persistent-agent patterns, and Assay, ProcPilot, and Organizational AGI papers"
+      }
+    },
     {
       "date": "2026-12-22",
       "category": "agentic-ai",
