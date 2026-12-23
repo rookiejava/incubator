@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-24",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "목",
+        "title": "2026-12-24 (목) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-24.md",
+        "summary": "Google A2UI zod v4 비호환·실전 폼 오류, RubyLLM 2.3.0·Open Artifacts v0.35.0, SPA-UI·ExecDroid·CHI 2027 논문, Intelligent UI vs Open Artifacts"
+      },
+      "en": {
+        "weekday": "Thu",
+        "title": "2026-12-24 (Thu) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-24.en.md",
+        "summary": "Google A2UI's zod v4 incompatibility and real-world form failures, RubyLLM 2.3.0 and Open Artifacts v0.35.0, SPA-UI, ExecDroid, and CHI 2027 papers, and Intelligent UI vs Open Artifacts"
+      }
+    },
+    {
       "date": "2026-12-23",
       "category": "agentic-ai",
       "ko": {
