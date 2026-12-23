@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "목",
+        "title": "2026-12-24 (목) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-24.md",
+        "summary": "Skydive-Neo·MiniSkydive·Clicking the Past 등 실시간 풀듀플렉스 CUA 논문 3편과 NOCA v0.0.2·Pi Roam 보안 점검, OpenClaw 하트비트 폐지, M(IS)USE 능동형 비서 실측"
+      },
+      "en": {
+        "weekday": "Thu",
+        "title": "2026-12-24 (Thu) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-24.en.md",
+        "summary": "Three real-time full-duplex CUA papers (Skydive-Neo, MiniSkydive, Clicking the Past), NOCA v0.0.2 and Pi Roam security reviews, OpenClaw's heartbeat retirement, and an audit of proactive assistants in M(IS)USE"
+      }
+    },
     {
       "date": "2026-12-23",
       "category": "agentic-ai",
