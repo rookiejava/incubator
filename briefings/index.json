@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-25",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "금",
+        "title": "2026-12-25 (금) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-25.md",
+        "summary": "AG-UI @ag-ui/client@1.0.8 상속 키 패치 수정, OpenRouter·GitHub Copilot MCP Apps 채택, Claude Desktop MCP Apps 실전 제약, Beyond Markup(IxDOM)·ACT/IVBench 연구, OpenAI Intelligent UI CPU 최적화 분석"
+      },
+      "en": {
+        "weekday": "Fri",
+        "title": "2026-12-25 (Fri) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-25.en.md",
+        "summary": "AG-UI @ag-ui/client@1.0.8 inherited-key patch fix, OpenRouter and GitHub Copilot adopt MCP Apps, practical Claude Desktop MCP Apps limits, Beyond Markup (IxDOM) and ACT/IVBench research, and OpenAI Intelligent UI CPU optimization analysis"
+      }
+    },
+    {
       "date": "2026-12-24",
       "category": "agentic-ai",
       "ko": {
