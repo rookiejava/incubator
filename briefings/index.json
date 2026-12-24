@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "금",
+        "title": "2026-12-25 (금) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-25.md",
+        "summary": "NVIDIA NOCA 보안 경계 심층 점검, OpenClaw automation reviews·LaneWatch, OpenAI Agents SDK v0.30.0(실시간 조향·장기 추론 마감 재개), Bottleneck Certificates·LEAH·DeepSWE-Pro·SHINE 연구 동향"
+      },
+      "en": {
+        "weekday": "Fri",
+        "title": "2026-12-25 (Fri) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-25.en.md",
+        "summary": "Deep dive into NVIDIA NOCA security boundaries, OpenClaw automation reviews and LaneWatch, OpenAI Agents SDK v0.30.0 with live steering and resumable reasoning deadlines, and research from Bottleneck Certificates, LEAH, DeepSWE-Pro, and SHINE"
+      }
+    },
     {
       "date": "2026-12-24",
       "category": "agentic-ai",
