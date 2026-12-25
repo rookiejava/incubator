@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "토",
+        "title": "2026-12-26 (토) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-26.md",
+        "summary": "OpenHands v1.60.0과 브레인-핸즈 샌드박스 분리, AWS Kiro Crew·Session Master Kit·The Harness·SCTC 아키텍처, Skydive vs Muse 12월 비교"
+      },
+      "en": {
+        "weekday": "Sat",
+        "title": "2026-12-26 (Sat) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-26.en.md",
+        "summary": "OpenHands v1.60.0 and brain-vs-hands sandbox separation, AWS Kiro Crew, Session Master Kit, The Harness, and SCTC architectures, plus the December Skydive vs Muse comparison"
+      }
+    },
     {
       "date": "2026-12-25",
       "category": "agentic-ai",
