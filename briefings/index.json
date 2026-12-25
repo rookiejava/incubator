@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-26",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "토",
+        "title": "2026-12-26 (토) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-26.md",
+        "summary": "AG-UI MCP 미들웨어 안전성 강화, A2UI 생태계 실사, assistant-ui·json-render-ui·OpenUI, Visual Coding·TasteSlides·MetaEnv, CopilotKit 3모드와 빅테크 3갈래 분화"
+      },
+      "en": {
+        "weekday": "Sat",
+        "title": "2026-12-26 (Sat) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-26.en.md",
+        "summary": "AG-UI MCP middleware safety hardening, A2UI ecosystem audit, assistant-ui, json-render-ui, and OpenUI, Visual Coding, TasteSlides, and MetaEnv, CopilotKit three-mode integration and big-tech three-way divergence"
+      }
+    },
+    {
       "date": "2026-12-25",
       "category": "agentic-ai",
       "ko": {
