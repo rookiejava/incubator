@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "일",
+        "title": "2026-12-27 (일) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-27.md",
+        "summary": "MCP::Apps(SEP-1865)·OpenRouter MCP 보안 경계, A2UI 퇴보 논쟁, CopilotKit v1.93.2·OpenUI 조용한 실패 분석, MV-Bench·DuplexOne·LiveDraft, Anthropic Playable pages·AI Studio 회고"
+      },
+      "en": {
+        "weekday": "Sun",
+        "title": "2026-12-27 (Sun) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-27.en.md",
+        "summary": "MCP::Apps (SEP-1865) and OpenRouter MCP security boundaries, the A2UI critique, CopilotKit v1.93.2 and OpenUI's silent-fail analysis, MV-Bench, DuplexOne and LiveDraft, Anthropic Playable pages and Google AI Studio retrospective"
+      }
+    },
     {
       "date": "2026-12-26",
       "category": "agentic-ai",
