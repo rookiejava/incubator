@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-27",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "일",
+        "title": "2026-12-27 (일) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-27.md",
+        "summary": "Pi Roam Gondolin 마이크로VM 샌드박스, IP-KVM CUA(arXiv 2612.40874), JFrog skills.sh LeaderboardCoup, ATLAS-Scope(2612.40629)·SQCAD·RSI-Galaxy·LMG·SkillWeave, AWS Kiro Crew, OpenHands 1.59~1.60 초안-실행 경계"
+      },
+      "en": {
+        "weekday": "Sun",
+        "title": "2026-12-27 (Sun) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-27.en.md",
+        "summary": "Pi Roam's Gondolin micro-VM sandbox workaround, IP-KVM computer-use CUA (arXiv 2612.40874), JFrog's skills.sh LeaderboardCoup campaign, ATLAS-Scope (2612.40629), SQCAD, RSI-Galaxy, LMG and SkillWeave, AWS Kiro Crew, and the OpenHands 1.59–1.60 draft-vs-execution boundary"
+      }
+    },
+    {
+      "date": "2026-12-27",
       "category": "generative-ui",
       "ko": {
         "weekday": "일",
