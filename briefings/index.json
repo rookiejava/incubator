@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "월",
+        "title": "2026-12-28 (월) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-28.md",
+        "summary": "AG-UI 페이지네이션 수정·OpenUI breaking 예고·MCP Ruby v1.15.0·IUI '27 교육 GenAI UI 21메커니즘·ChatGPT Intelligent UI 설계 정리"
+      },
+      "en": {
+        "weekday": "Mon",
+        "title": "2026-12-28 (Mon) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-28.en.md",
+        "summary": "AG-UI tool-list pagination fix, OpenUI breaking prop-order preview, MCP Ruby v1.15.0, IUI '27's 21 UI mechanisms for GenAI in education, and ChatGPT Intelligent UI's architecture recap"
+      }
+    },
     {
       "date": "2026-12-27",
       "category": "agentic-ai",

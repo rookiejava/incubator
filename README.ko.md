@@ -20,11 +20,11 @@
 
 | 날짜 | 제목 | 웹 뷰어 | 원문 |
 | --- | --- | --- | --- |
+| 2026-12-28 (월) | 2026-12-28 (월) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-28) | [한국어](briefings/generative-ui/2026/12/2026-12-28.md) · [English](briefings/generative-ui/2026/12/2026-12-28.en.md) |
 | 2026-12-27 (일) | 2026-12-27 (일) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-27) | [한국어](briefings/generative-ui/2026/12/2026-12-27.md) · [English](briefings/generative-ui/2026/12/2026-12-27.en.md) |
 | 2026-12-26 (토) | 2026-12-26 (토) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-26) | [한국어](briefings/generative-ui/2026/12/2026-12-26.md) · [English](briefings/generative-ui/2026/12/2026-12-26.en.md) |
 | 2026-12-25 (금) | 2026-12-25 (금) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-25) | [한국어](briefings/generative-ui/2026/12/2026-12-25.md) · [English](briefings/generative-ui/2026/12/2026-12-25.en.md) |
 | 2026-12-24 (목) | 2026-12-24 (목) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-24) | [한국어](briefings/generative-ui/2026/12/2026-12-24.md) · [English](briefings/generative-ui/2026/12/2026-12-24.en.md) |
-| 2026-12-23 (수) | 2026-12-23 (수) 생성형 UI 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-23) | [한국어](briefings/generative-ui/2026/12/2026-12-23.md) · [English](briefings/generative-ui/2026/12/2026-12-23.en.md) |
 
 ### AI OS · 자율형/능동형 에이전트 — `category: "agentic-ai"`
 
