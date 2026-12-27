@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-28",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "월",
+        "title": "2026-12-28 (월) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-28.md",
+        "summary": "adf microVM·Sikemux Rust 커널·CrossCraft 합성 공격·CrewAI 1.15.55 자체 MCP·RSIBench 과적합 검증"
+      },
+      "en": {
+        "weekday": "Mon",
+        "title": "2026-12-28 (Mon) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-28.en.md",
+        "summary": "adf 1-second microVM desktop fleet, Sikemux deterministic Rust kernel, CrossCraft cross-carrier composition attacks, CrewAI 1.15.55 custom MCP client, and RSIBench harness overfitting results"
+      }
+    },
+    {
+      "date": "2026-12-28",
       "category": "generative-ui",
       "ko": {
         "weekday": "월",

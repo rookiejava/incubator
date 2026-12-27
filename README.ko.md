@@ -30,11 +30,11 @@
 
 | 날짜 | 제목 | 웹 뷰어 | 원문 |
 | --- | --- | --- | --- |
+| 2026-12-28 (월) | 2026-12-28 (월) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-28) | [한국어](briefings/agentic-ai/2026/12/2026-12-28.md) · [English](briefings/agentic-ai/2026/12/2026-12-28.en.md) |
 | 2026-12-27 (일) | 2026-12-27 (일) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-27) | [한국어](briefings/agentic-ai/2026/12/2026-12-27.md) · [English](briefings/agentic-ai/2026/12/2026-12-27.en.md) |
 | 2026-12-26 (토) | 2026-12-26 (토) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-26) | [한국어](briefings/agentic-ai/2026/12/2026-12-26.md) · [English](briefings/agentic-ai/2026/12/2026-12-26.en.md) |
 | 2026-12-25 (금) | 2026-12-25 (금) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-25) | [한국어](briefings/agentic-ai/2026/12/2026-12-25.md) · [English](briefings/agentic-ai/2026/12/2026-12-25.en.md) |
 | 2026-12-24 (목) | 2026-12-24 (목) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-24) | [한국어](briefings/agentic-ai/2026/12/2026-12-24.md) · [English](briefings/agentic-ai/2026/12/2026-12-24.en.md) |
-| 2026-12-23 (수) | 2026-12-23 (수) AI OS·에이전트 동향 | [보기](https://rookiejava.github.io/incubator/#briefings/agentic-ai/2026-12-23) | [한국어](briefings/agentic-ai/2026/12/2026-12-23.md) · [English](briefings/agentic-ai/2026/12/2026-12-23.en.md) |
 
 ## GitHub Pages 뷰어
 
