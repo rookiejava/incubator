@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-29",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "화",
+        "title": "2026-12-29 (화) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-29.md",
+        "summary": "AG-UI release/2026-12-28 breaking 배포, OpenUI 폼 격리 수정, TraceCraft(arXiv 2612.40269), 코딩 에이전트 5종 GenUI 비교"
+      },
+      "en": {
+        "weekday": "Tue",
+        "title": "2026-12-29 (Tue) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-29.en.md",
+        "summary": "AG-UI release/2026-12-28 breaking changes, OpenUI form-isolation fix, TraceCraft (arXiv 2612.40269), and Generative UI across five coding agents"
+      }
+    },
+    {
       "date": "2026-12-28",
       "category": "agentic-ai",
       "ko": {
