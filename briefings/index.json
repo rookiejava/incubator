@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "화",
+        "title": "2026-12-29 (화) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-29.md",
+        "summary": "Agenvoy 무샌드박스 폴백 제거·microVM 런타임 집중, On the loop 3층 통제·드리프트 방지 하트비트, CrewAI 1.15.56·OpenAI Agents SDK v0.30.0 분석, Ramulus(arXiv 2612.41435)"
+      },
+      "en": {
+        "weekday": "Tue",
+        "title": "2026-12-29 (Tue) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-29.en.md",
+        "summary": "Agenvoy removes its unsandboxed fallback, microVM agent runtimes cluster with releases, \"on the loop\" three-layer control and drift-free heartbeats, CrewAI 1.15.56 and OpenAI Agents SDK v0.30.0 analysis, and Ramulus (arXiv 2612.41435)"
+      }
+    },
     {
       "date": "2026-12-28",
       "category": "agentic-ai",
