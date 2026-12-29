@@ -3,6 +3,24 @@
   "items": [
     {
       "date": "2026-12-30",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "수",
+        "title": "2026-12-30 (수) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-30.md",
+        "summary": "NVIDIA NOCA 5대 통제·14.2k 스타, CrewAI 1.15.56 MCP·A2A RCE 상세 공개, 능동형 에이전트 4대 원시 요소·TriggerDSL, MiniDots·SpeedCUA·SOLAR-MA."
+      },
+      "en": {
+        "weekday": "Wed",
+        "title": "2026-12-30 (Wed) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-30.en.md",
+        "summary": "NVIDIA NOCA's five controls and 14.2k stars, CrewAI 1.15.56 MCP/A2A RCE details, four proactive-agent primitives and TriggerDSL, and MiniDots, SpeedCUA, SOLAR-MA"
+      }
+    },
+    {
+      "date": "2026-12-30",
       "category": "generative-ui",
       "ko": {
         "weekday": "수",
