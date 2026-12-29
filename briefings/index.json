@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "수",
+        "title": "2026-12-30 (수) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-30.md",
+        "summary": "Google Antigravity 웹 Interactive MCP Apps·원격 포크, markshape OpenUI·json-render 스트리밍 최대 227배 가속, assistant-ui 연말 패치, MV-Bench 데이터 바인딩 21% 격차."
+      },
+      "en": {
+        "weekday": "Wed",
+        "title": "2026-12-30 (Wed) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-30.en.md",
+        "summary": "Google Antigravity web Interactive MCP Apps and remote forking, markshape OpenUI/json-render streaming up to 227x faster, assistant-ui year-end patches, and MV-Bench's 21% data-binding gap"
+      }
+    },
     {
       "date": "2026-12-29",
       "category": "agentic-ai",
