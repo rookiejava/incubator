@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "목",
+        "title": "2026-12-31 (목) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2026/12/2026-12-31.md",
+        "summary": "cua CVE-2026-161350 패치·Hermes v1.1.2 오클릭 0건, IETF ICON·HistBound, Read-Only 핸드오프 감사(arXiv 2612.44870), TickCUA 0.2M·MemGist 하이브리드 메모리"
+      },
+      "en": {
+        "weekday": "Thu",
+        "title": "2026-12-31 (Thu) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2026/12/2026-12-31.en.md",
+        "summary": "cua CVE-2026-161350 fix and Hermes v1.1.2 zero mis-clicks, IETF ICON and HistBound, read-only handoff audit (arXiv 2612.44870), TickCUA 0.2M and MemGist hybrid memory"
+      }
+    },
     {
       "date": "2026-12-30",
       "category": "agentic-ai",
