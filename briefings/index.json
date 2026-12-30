@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2026-12-31",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "목",
+        "title": "2026-12-31 (목) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2026/12/2026-12-31.md",
+        "summary": "AG-UI release/2026-12-30·MCP Apps ext-apps v2.2.0·synapse, SaveSlot 2계층 대시보드·Croncierge, HandoffHarness·A-GRC, Antigravity 무료 계정 확대"
+      },
+      "en": {
+        "weekday": "Thu",
+        "title": "2026-12-31 (Thu) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2026/12/2026-12-31.en.md",
+        "summary": "AG-UI release/2026-12-30, MCP Apps ext-apps v2.2.0 and synapse, SaveSlot two-layer dashboards and Croncierge, HandoffHarness and A-GRC, and Antigravity's free-plan expansion"
+      }
+    },
+    {
       "date": "2026-12-30",
       "category": "agentic-ai",
       "ko": {
