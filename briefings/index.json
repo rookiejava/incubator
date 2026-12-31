@@ -20,6 +20,24 @@
       }
     },
     {
+      "date": "2027-01-01",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "금",
+        "title": "2027-01-01 (금) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2027/01/2027-01-01.md",
+        "summary": "AG-UI PR #3840·CopilotKit runtime-go 미결 MCP 호출 보안 수정, json-render SSR 지원, EchoCUA(39.7~53.8% 단축)·PAGE(+16%p)·WebGNN(16.1ms), Antigravity 제로-토큰 콜백·Claude 2026 결산"
+      },
+      "en": {
+        "weekday": "Fri",
+        "title": "2027-01-01 (Fri) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2027/01/2027-01-01.en.md",
+        "summary": "AG-UI PR #3840 and CopilotKit runtime-go fix stale open MCP call execution, json-render adds SSR, EchoCUA cuts CUA time 39.7–53.8%, PAGE +16 pp, WebGNN 16.1 ms, Antigravity zero-token callbacks and Claude's 2026 recap"
+      }
+    },
+    {
       "date": "2026-12-31",
       "category": "agentic-ai",
       "ko": {
