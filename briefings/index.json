@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "agentic-ai",
+      "ko": {
+        "weekday": "금",
+        "title": "2027-01-01 (금) AI OS·에이전트 동향",
+        "categoryLabel": "AI OS · 에이전트 동향",
+        "path": "briefings/agentic-ai/2027/01/2027-01-01.md",
+        "summary": "Cua Driver 비밀번호 앱 차단·ChronoVM 제안, OpenClaw/Hermes 연말 업데이트, OpenAI Agents SDK 13건 병행 패치, SQLAct(성공률 +5.2%p·비용 1/5)·ExecSafe·MemProp·GameCUA 논문"
+      },
+      "en": {
+        "weekday": "Fri",
+        "title": "2027-01-01 (Fri) AI OS & Agents Briefing",
+        "categoryLabel": "AI OS & Agents Briefing",
+        "path": "briefings/agentic-ai/2027/01/2027-01-01.en.md",
+        "summary": "Cua Driver blocks password-manager apps and the ChronoVM proposal, OpenClaw/Hermes year-end updates, 13 parallel OpenAI Agents SDK fixes, SQLAct (+5.2 pp success, 1/5 cost), ExecSafe, MemProp and GameCUA papers"
+      }
+    },
     {
       "date": "2026-12-31",
       "category": "agentic-ai",
