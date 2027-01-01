@@ -1,6 +1,24 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "generative-ui",
+      "ko": {
+        "weekday": "토",
+        "title": "2027-01-02 (토) 생성형 UI 동향",
+        "categoryLabel": "생성형 UI 동향",
+        "path": "briefings/generative-ui/2027/01/2027-01-02.md",
+        "summary": "MCP Apps 발신 구분(PR #925), assistant-ui 새해 릴리스 3건, MontageBench·BatchBench·MiniMe 논문 및 Jakob Nielsen 2026 GenUI 채점 정리"
+      },
+      "en": {
+        "weekday": "Sat",
+        "title": "2027-01-02 (Sat) Generative UI Briefing",
+        "categoryLabel": "Generative UI Briefing",
+        "path": "briefings/generative-ui/2027/01/2027-01-02.en.md",
+        "summary": "MCP Apps initiator attribution (PR #925), three assistant-ui New Year releases, MontageBench, BatchBench and MiniMe papers, and Jakob Nielsen's 2026 GenUI forecast scored"
+      }
+    },
     {
       "date": "2027-01-01",
       "category": "agentic-ai",

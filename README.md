@@ -20,11 +20,11 @@
 
 | Date | Title | Viewer | Original |
 | --- | --- | --- | --- |
+| 2027-01-02 (Sat) | 2027-01-02 (Sat) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2027-01-02) | [English](briefings/generative-ui/2027/01/2027-01-02.en.md) · [한국어](briefings/generative-ui/2027/01/2027-01-02.md) |
 | 2027-01-01 (Fri) | 2027-01-01 (Fri) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2027-01-01) | [English](briefings/generative-ui/2027/01/2027-01-01.en.md) · [한국어](briefings/generative-ui/2027/01/2027-01-01.md) |
 | 2026-12-31 (Thu) | 2026-12-31 (Thu) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-31) | [English](briefings/generative-ui/2026/12/2026-12-31.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-31.md) |
 | 2026-12-30 (Wed) | 2026-12-30 (Wed) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-30) | [English](briefings/generative-ui/2026/12/2026-12-30.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-30.md) |
 | 2026-12-29 (Tue) | 2026-12-29 (Tue) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-29) | [English](briefings/generative-ui/2026/12/2026-12-29.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-29.md) |
-| 2026-12-28 (Mon) | 2026-12-28 (Mon) Generative UI Briefing | [Open](https://rookiejava.github.io/incubator/#briefings/generative-ui/2026-12-28) | [English](briefings/generative-ui/2026/12/2026-12-28.en.md) · [한국어](briefings/generative-ui/2026/12/2026-12-28.md) |
 
 ### AI OS & Autonomous/Proactive Agents — `category: "agentic-ai"`
 
